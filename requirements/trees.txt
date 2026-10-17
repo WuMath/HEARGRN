@@ -1,0 +1,4 @@
+-r core.txt
+pandas==2.2.3
+scikit-learn==1.5.2
+arboreto==0.1.6

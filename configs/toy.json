@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "modules": 2,
+  "parent_expansion": "screened",
+  "nested_penalty_policy": "shared_full",
+  "screen_repeats": 2,
+  "bootstraps": 2,
+  "fit_iterations": 50,
+  "evidence_budget": 100,
+  "complete_mandatory_evidence": true
+}

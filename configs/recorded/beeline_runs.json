@@ -1,0 +1,212 @@
+[
+  {
+    "config": "GSD_01.json",
+    "input": "Curated/GSD/GSD-2000-1",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-1",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_02.json",
+    "input": "Curated/GSD/GSD-2000-2",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-2",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_03.json",
+    "input": "Curated/GSD/GSD-2000-3",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-3",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_04.json",
+    "input": "Curated/GSD/GSD-2000-4",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-4",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_05.json",
+    "input": "Curated/GSD/GSD-2000-5",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-5",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_06.json",
+    "input": "Curated/GSD/GSD-2000-6",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-6",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_07.json",
+    "input": "Curated/GSD/GSD-2000-7",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-7",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_08.json",
+    "input": "Curated/GSD/GSD-2000-8",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-8",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_09.json",
+    "input": "Curated/GSD/GSD-2000-9",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-9",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "GSD_10.json",
+    "input": "Curated/GSD/GSD-2000-10",
+    "output": "gsd_jaspar_30/Curated_GSD_GSD-2000-10",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_01.json",
+    "input": "Curated/HSC/HSC-2000-1",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-1",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_02.json",
+    "input": "Curated/HSC/HSC-2000-2",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-2",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_03.json",
+    "input": "Curated/HSC/HSC-2000-3",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-3",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_04.json",
+    "input": "Curated/HSC/HSC-2000-4",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-4",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_05.json",
+    "input": "Curated/HSC/HSC-2000-5",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-5",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_06.json",
+    "input": "Curated/HSC/HSC-2000-6",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-6",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_07.json",
+    "input": "Curated/HSC/HSC-2000-7",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-7",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_08.json",
+    "input": "Curated/HSC/HSC-2000-8",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-8",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_09.json",
+    "input": "Curated/HSC/HSC-2000-9",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-9",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "HSC_10.json",
+    "input": "Curated/HSC/HSC-2000-10",
+    "output": "hsc_jaspar_10/Curated_HSC_HSC-2000-10",
+    "cells": 2000,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_01.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-1",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-1",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_02.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-2",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-2",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_03.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-3",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-3",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_04.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-4",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-4",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_05.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-5",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-5",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_06.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-6",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-6",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_07.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-7",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-7",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_08.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-8",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-8",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_09.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-9",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-9",
+    "cells": 500,
+    "source": "saved summary.json"
+  },
+  {
+    "config": "dyn-CY_10.json",
+    "input": "Synthetic/dyn-CY/dyn-CY-500-10",
+    "output": "beeline_expanded_2026-10-07/Synthetic_dyn-CY_dyn-CY-500-10",
+    "cells": 500,
+    "source": "saved summary.json"
+  }
+]

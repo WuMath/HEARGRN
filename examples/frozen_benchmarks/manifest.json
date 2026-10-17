@@ -1,0 +1,20 @@
+{
+  "description": "Frozen summary scores used by manuscript figure scripts. No raw expression or edge-level records. Internal historical method labels are preserved.",
+  "files": [
+    {
+      "path": "bmmc_full_benchmark/abduct_score_tuning/abductgrn_multiome_rescue_m1_a05_b01/full_method_score_table.csv",
+      "sha256": "7bc5d6d2a5f7bb7cf5c6f8fb1b123b7a15ccfd4949070a594e33326748dd71f7",
+      "bytes": 4491
+    },
+    {
+      "path": "beeline_expanded_truth_2026-10-07/summary.csv",
+      "sha256": "9337db140d70aa4d438e1a5ede6e070e19f8bc210b4ebd59a8d425befd21c1e1",
+      "bytes": 9965
+    },
+    {
+      "path": "scenicplus_six_cell_lines/all_metrics.csv",
+      "sha256": "9b84dc982534cf2b7369ec0f51f379961413da49bf8cf579f7284ad1837395a6",
+      "bytes": 21286
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-17",
+  "python": "3.11.7",
+  "isolated_environment": true,
+  "full_experiments_rerun": false,
+  "core_source_sha256": "ab86e5201bd98de87aa265faa51e48deb79d65d94cf58573e512d1311aac6138",
+  "core_release_sha256": "ab86e5201bd98de87aa265faa51e48deb79d65d94cf58573e512d1311aac6138",
+  "python_files_syntax_checked": 187,
+  "frozen_tables_verified": 3,
+  "tests_passed": 24,
+  "toy_run": {
+    "cells": 80,
+    "genes": 5,
+    "candidate_edges": 4,
+    "supported_edges": 3,
+    "evidence_cost": 18.0
+  },
+  "benchmark_pdfs": [
+    "benchmark_cd4_t_activated.pdf",
+    "benchmark_cd4_t_naive.pdf",
+    "benchmark_dyn_cy.pdf",
+    "benchmark_five_dataset_overview.pdf",
+    "benchmark_gsd.pdf",
+    "benchmark_hsc.pdf",
+    "fig_scenicplus_promoter_gm12878.pdf",
+    "fig_scenicplus_promoter_hepg2.pdf",
+    "fig_scenicplus_promoter_k562.pdf"
+  ],
+  "layout_fixture_checks": "passed: curated truth, flattened synthetic truth, unchanged expression, case matrix",
+  "missing_local_document_links": [],
+  "not_run": [
+    "full BMMC and BEELINE fitting",
+    "full mouse and hESC fitting/enrichment",
+    "external CellOracle/Pando/FigR runtimes",
+    "remote data URL availability",
+    "GitHub CI and push"
+  ],
+  "git_exclusions_verified": true
+}

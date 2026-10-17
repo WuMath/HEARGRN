@@ -1,0 +1,6 @@
+# Isolated baseline environment; tested with Python 3.11 on Windows.
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+scikit-learn==1.5.2
+arboreto==0.1.6

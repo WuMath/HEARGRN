@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the HEARGRN software repository. Manuscript citation details will be added after publication."
+type: software
+title: "HEARGRN"
+version: 0.1.0
+authors:
+  - family-names: Wu
+    given-names: Yan
+  - family-names: Wang
+    given-names: Jiahe
+  - family-names: Li
+    given-names: Yang
+repository-code: "https://github.com/WuMath/AbductGRN"

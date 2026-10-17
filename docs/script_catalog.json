@@ -1,0 +1,1622 @@
+[
+  {
+    "path": "code/src/abductgrn/__init__.py",
+    "summary": "Backward-compatible import path for HEARGRN.",
+    "imports": [
+      "heargrn"
+    ]
+  },
+  {
+    "path": "code/src/abductgrn/multiome_rescue.py",
+    "summary": "Backward-compatible import path for HEARGRN.",
+    "imports": [
+      "heargrn.multiome_rescue"
+    ]
+  },
+  {
+    "path": "code/src/abductgrn/pipeline.py",
+    "summary": "Backward-compatible import path for HEARGRN.",
+    "imports": [
+      "heargrn.pipeline"
+    ]
+  },
+  {
+    "path": "code/src/abductgrn/promoter_prior.py",
+    "summary": "Backward-compatible import path for HEARGRN.",
+    "imports": [
+      "heargrn.promoter_prior"
+    ]
+  },
+  {
+    "path": "code/src/analyze_abduct_budget_prefix.py",
+    "summary": "Retrospective diagnostic of AbductGRN ranking at spent evidence budgets.",
+    "imports": [
+      "pathlib",
+      "scipy.stats",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/analyze_bmmc_edge_differences.py",
+    "summary": "Check whether score-specific edges are also RNA-association-specific in held-out donors.",
+    "imports": [
+      "collections",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/analyze_case_method_signatures.py",
+    "summary": "Audit case-study evidence funnels and cross-context comparability.",
+    "imports": [
+      "__future__",
+      "itertools",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/analyze_case_reference_programs.py",
+    "summary": "Descriptive TF-program analyses inspired by published GRN case studies.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/analyze_case_regulons.py",
+    "summary": "TF target-count and GO/KEGG analysis for non-BMMC case networks.",
+    "imports": [
+      "__future__",
+      "case_study_non_bmmc",
+      "matplotlib.colors",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/analyze_full_case_enrichment.py",
+    "summary": "Exploratory GO:BP/KEGG of full-input case GRN Supported targets.",
+    "imports": [
+      "__future__",
+      "audit_case_candidate_scope",
+      "mouse_figure3_palette",
+      "pathlib",
+      "run_case_full_candidates"
+    ]
+  },
+  {
+    "path": "code/src/analyze_gsd_case.py",
+    "summary": "Descriptive GSD case study; does not train or evaluate AbductGRN.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/apply_bmmc_multiome_rescue.py",
+    "summary": "Apply fixed RNA + motif + discovery-ATAC candidate rescue to four BMMC fits.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "heargrn.multiome_rescue",
+      "pathlib",
+      "report_bmmc_per_cell_fbeta"
+    ]
+  },
+  {
+    "path": "code/src/apply_bmmc_promoter_prior.py",
+    "summary": "Create a separate AbductGRN + promoter motif variant for four BMMC contexts.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "heargrn.promoter_prior",
+      "pathlib",
+      "report_bmmc_per_cell_fbeta"
+    ]
+  },
+  {
+    "path": "code/src/apply_gm12878_multiome_rescue.py",
+    "summary": "Apply the project's fixed motif and discovery-ATAC rescue to GM12878.",
+    "imports": [
+      "benchmark_gm12878",
+      "heargrn.multiome_rescue",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/audit_beeline_metric_discrepancy.py",
+    "summary": "Independently verify fixed-budget and AUROC metrics for the displayed BEELINE networks.",
+    "imports": [
+      "__future__",
+      "benchmark_beeline_expanded",
+      "math"
+    ]
+  },
+  {
+    "path": "code/src/audit_bmmc_tf_expression.py",
+    "summary": "Record TF RNA detection in the two BMMC evaluation donors.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/audit_case_candidate_scope.py",
+    "summary": "Audit full candidate scope in the two independent RNA case studies.",
+    "imports": [
+      "__future__",
+      "case_study_non_bmmc",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/audit_predictive_calibration.py",
+    "summary": "Null simulation for the held-out predictive utility test, with fixed TF family.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/audit_reference_coverage.py",
+    "summary": "Measure reference coverage before and after fixed feature selection.",
+    "imports": [
+      "pathlib",
+      "run_real_beeline_batch"
+    ]
+  },
+  {
+    "path": "code/src/audit_shared_penalty_bmmc.py",
+    "summary": "Development-only audit of common penalty in nested predictive gain fits.",
+    "imports": [
+      "dataclasses",
+      "heargrn.pipeline",
+      "pathlib",
+      "run_bmmc_differential_case",
+      "sklearn.metrics",
+      "tune_edge_score_bmmc",
+      "tune_parent_expansion_bmmc"
+    ]
+  },
+  {
+    "path": "code/src/benchmark_beeline_complete_truth.py",
+    "summary": "Re-score frozen BEELINE GSD/HSC predictions against complete simulation truth.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/benchmark_beeline_expanded.py",
+    "summary": "Score ten BEELINE generating-network families with a fixed top-20% budget.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/benchmark_gm12878.py",
+    "summary": "Matched RNA pilot on the supplied GM12878 simulated data.",
+    "imports": [
+      "__future__",
+      "arboreto.algo",
+      "arboreto.core",
+      "dataclasses",
+      "heargrn",
+      "heargrn.paths",
+      "pathlib",
+      "scipy.sparse",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/benchmark_scenicplus_cell_lines.py",
+    "summary": "Reproducible small-panel SCENIC+ cell-line benchmark.",
+    "imports": [
+      "__future__",
+      "arboreto.algo",
+      "arboreto.core",
+      "collections",
+      "dataclasses",
+      "heargrn",
+      "heargrn.multiome_rescue",
+      "heargrn.paths",
+      "pathlib",
+      "scipy.io",
+      "scipy.sparse",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/bootstrap_bmmc_multiome_vs_celloracle.py",
+    "summary": "Target-gene cluster bootstrap for the held-out structural-reference score gap.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant"
+    ]
+  },
+  {
+    "path": "code/src/build_benchmark_supplement.py",
+    "summary": "Build the supplement using only each method's top-20% ranked edges.",
+    "imports": [
+      "__future__",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_cd16_structural_reference.py",
+    "summary": "Exploratory Mon pCHi-C reference for CD16+ monocytes; subtype mismatch.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_cd8_structural_reference.py",
+    "summary": "Build the pre-specified CD8 structural-reference intervals after locking parameters.",
+    "imports": [
+      "collections",
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case",
+      "prepare_bmmc_motif_hic_reference",
+      "pyliftover",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_data_driven_reference_intervals.py",
+    "summary": "Lift external pCHi-C contacts and intersect held-out-donor ATAC peaks.",
+    "imports": [
+      "bisect",
+      "collections",
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case",
+      "prepare_bmmc_motif_hic_reference",
+      "pyliftover"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_data_driven_structural_labels.py",
+    "summary": "Join TF motifs to accessible distal pCHi-C peaks for a PU edge reference.",
+    "imports": [
+      "collections",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_ery_structural_reference.py",
+    "summary": "Build Ery pCHi-C structural reference only after score selection is locked.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_proery_structural_reference.py",
+    "summary": "Build EP contact reference after ranking weights were locked.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_bmmc_transitional_structural_reference.py",
+    "summary": "Build reserved transitional B reference after new-rule parameters are locked.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/build_current_method_score_table.py",
+    "summary": "Collect comparable structural-reference scores with explicit run variants.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/case_study_non_bmmc.py",
+    "summary": "Reproducible descriptive GRN cases on BEELINE real expression data.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "matplotlib.colors",
+      "pathlib",
+      "sklearn.decomposition",
+      "sklearn.preprocessing"
+    ]
+  },
+  {
+    "path": "code/src/compare_beeline_versions.py",
+    "summary": "Check whether experimental files used from old BEELINE layout match v4 bytewise.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/diagnose_bmmc_module_count.py",
+    "summary": "D-only split-half stability and reconstruction for module counts.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/download_paper_data.py",
+    "summary": "Download pinned AbductGRN input and evaluation files.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_abduct_full_variant.py",
+    "summary": "Compare a separately fitted AbductGRN variant with frozen full benchmarks.",
+    "imports": [
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc.py",
+    "summary": "Descriptive ranking against held-out-donor promoter accessibility association.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_cd16_locked.py",
+    "summary": "Exploratory locked score transfer against approximate Mon reference.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_cd8_locked.py",
+    "summary": "One-time CD8 holdout check of the locked AbductGRN parameter choice.",
+    "imports": [
+      "evaluate_bmmc_motif_hic_reference",
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_ery_locked.py",
+    "summary": "Evaluate locked score model on reserved Erythroblast structural labels.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_expressed_reference.py",
+    "summary": "Sensitivity analysis excluding TFs with <10% RNA detection in either held-out donor.",
+    "imports": [
+      "evaluate_bmmc_motif_hic_reference",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_expression_priors.py",
+    "summary": "Development diagnostic: D-only expression ranks for frozen BMMC candidate sets.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "heargrn.pipeline",
+      "pathlib",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.stats",
+      "sklearn.utils.extmath"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_motif_hic_reference.py",
+    "summary": "Benchmark fixed BMMC TF-target scores against positive-unlabeled structural references.",
+    "imports": [
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_motif_specificity.py",
+    "summary": "Bounded, label-free motif specificity and ATAC-weight ablation.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "evaluate_bmmc_promoter_accessibility",
+      "heargrn.pipeline",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_multimodal_benchmark.py",
+    "summary": "Evaluate matched BMMC networks against held-out donor promoter ATAC associations.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_prior_rescue.py",
+    "summary": "Rescue motif-supported edges excluded by RNA module screening.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "evaluate_bmmc_promoter_accessibility",
+      "heargrn.pipeline",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_proery_locked.py",
+    "summary": "Evaluate locked ranking on the declared Proerythroblast fallback.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_promoter_accessibility.py",
+    "summary": "Training-donor ATAC promoter openness as a motif-prior modifier.",
+    "imports": [
+      "__future__",
+      "bisect",
+      "collections",
+      "evaluate_abduct_full_variant",
+      "heargrn.pipeline",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.io",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_promoter_prior.py",
+    "summary": "Exploratory promoter-motif prior ranking on frozen BMMC GRN predictions.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_ridge_prior.py",
+    "summary": "D-only multivariable ridge edge scores; exploratory frozen-panel diagnostic.",
+    "imports": [
+      "__future__",
+      "evaluate_abduct_full_variant",
+      "heargrn.pipeline",
+      "report_bmmc_per_cell_fbeta",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_bmmc_transitional_locked.py",
+    "summary": "Evaluate locked new-rule model on reserved transitional B structural labels.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_external.py",
+    "summary": "Evaluate a locked RNA prediction table against an independent partial ChIP reference.",
+    "imports": [
+      "__future__",
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_gold_grn_classification.py",
+    "summary": "Complete-label BEELINE BoolODE classification benchmark.",
+    "imports": [
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_perturbation.py",
+    "summary": "Evaluate locked GRN scores against disjoint-control perturbation responses.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_sergio_gold_classification.py",
+    "summary": "Evaluate completed SERGIO 100G fixed-panel network predictions.",
+    "imports": [
+      "evaluate_gold_grn_classification",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/evaluate_split_reproducibility.py",
+    "summary": "Dictys-inspired disjoint-cell network reproducibility diagnostic.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "run_paper_style_sensitivity",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/export_hesc_paper_panels.py",
+    "summary": "Generate and export the six hESC manuscript subfigures as separate PDFs.",
+    "imports": [
+      "__future__",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/export_scenicplus_promoter_pdfs.py",
+    "summary": "Export one four-metric promoter ChIP benchmark PDF per cell line.",
+    "imports": [
+      "__future__",
+      "matplotlib.patches",
+      "plot_scenicplus_promoter_benchmark"
+    ]
+  },
+  {
+    "path": "code/src/extract_bmmc_data_driven_hic.py",
+    "summary": "Extract cell-type-matched distal pCHi-C contacts for selected BMMC targets.",
+    "imports": [
+      "collections",
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/heargrn/__init__.py",
+    "summary": "Auditable, RNA-only experimental implementation of HEARGRN.",
+    "imports": [
+      "pipeline"
+    ]
+  },
+  {
+    "path": "code/src/heargrn/multiome_rescue.py",
+    "summary": "Motif-supported candidate rescue with discovery-only promoter ATAC.",
+    "imports": [
+      "__future__",
+      "bisect",
+      "collections",
+      "pathlib",
+      "promoter_prior",
+      "scipy.io",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/heargrn/paths.py",
+    "summary": "Portable data locations. Set environment variables before starting Python.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/heargrn/pipeline.py",
+    "summary": "Five-stage exploratory HEARGRN pipeline for small BEELINE networks.",
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "multiome_rescue",
+      "pathlib",
+      "promoter_prior",
+      "scipy.cluster.hierarchy",
+      "scipy.interpolate",
+      "scipy.spatial.distance",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/heargrn/promoter_prior.py",
+    "summary": "Optional promoter motif prior for ranking an already inferred GRN.",
+    "imports": [
+      "__future__",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/inspect_bmmc_hic.py",
+    "summary": "Inspect public Javierre 2016 pCHi-C coverage of the fixed BMMC panel.",
+    "imports": [
+      "collections",
+      "heargrn.paths",
+      "pathlib",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/inspect_local_data.py",
+    "summary": "Read-only inventory for the local AbductGRN data directory.",
+    "imports": [
+      "__future__",
+      "collections",
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/make_bmmc_data_driven_benchmark_panel.py",
+    "summary": "Set a tractable benchmark panel from fitting-donor features only.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/mouse_figure3_palette.py",
+    "summary": "Shared blue–near-white–red palette for manuscript Figure 3.",
+    "imports": []
+  },
+  {
+    "path": "code/src/plot_bmmc_differential_case.py",
+    "summary": "Publication-oriented descriptive BMMC context-specific GRN figures.",
+    "imports": [
+      "collections",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_bmmc_differential_umap.py",
+    "summary": "Four-context BMMC UMAP: fit on model-input donors, project held-out donors.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case",
+      "sklearn.decomposition"
+    ]
+  },
+  {
+    "path": "code/src/plot_bmmc_motif_hic_benchmark.py",
+    "summary": "Publication-style heatmaps of the strict BMMC structural-reference comparison.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_case_biological_findings.py",
+    "summary": "Render focused, descriptive biological summaries from frozen case outputs.",
+    "imports": [
+      "__future__",
+      "matplotlib.patches",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_case_method_evidence.py",
+    "summary": "Render audit plots from frozen independent-case RNA outputs.",
+    "imports": [
+      "__future__",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_case_reference_composite.py",
+    "summary": "Plot fixed TF target-set activity and expression profiles from case audits.",
+    "imports": [
+      "__future__",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_case_umaps.py",
+    "summary": "Descriptive UMAPs for the BMMC and K562 case analyses.",
+    "imports": [
+      "__future__",
+      "pathlib",
+      "prepare_bmmc_case",
+      "prepare_dixit_validation",
+      "scipy.sparse",
+      "sklearn.decomposition"
+    ]
+  },
+  {
+    "path": "code/src/plot_experiments.py",
+    "summary": "Create static diagnostic figures from saved, unmodified experiment summaries.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_final_five_benchmarks.py",
+    "summary": "Plot the five benchmark datasets retained in the manuscript.",
+    "imports": [
+      "__future__",
+      "matplotlib.patches",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_followup.py",
+    "summary": "Publication-style diagnostic panels from completed follow-up JSON outputs.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_hesc_specificity_matrices.py",
+    "summary": "hESC counterpart of the mouse TF–target and expression panels.",
+    "imports": [
+      "__future__"
+    ]
+  },
+  {
+    "path": "code/src/plot_mouse_specificity_matrices.py",
+    "summary": "Case-study expression and scored-edge specificity matrices.",
+    "imports": [
+      "__future__",
+      "collections",
+      "heargrn.paths",
+      "matplotlib.colors",
+      "matplotlib.patches",
+      "mouse_figure3_palette",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_paper_style_sensitivity.py",
+    "summary": "Publication-style descriptive plots for the exploratory sensitivity study.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/plot_scenicplus_promoter_benchmark.py",
+    "summary": "Plot the three promoter ChIP benchmarks with one HEARGRN variant.",
+    "imports": [
+      "__future__",
+      "matplotlib.patches",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_case.py",
+    "summary": "Donor-held-out BMMC RNA/ATAC case study (descriptive cross-modal check).",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "scipy.sparse",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_cd16_exploratory.py",
+    "summary": "Exploratory CD16+ monocyte transfer check with external Mon contacts.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_cd16_multiome.py",
+    "summary": "Matched RNA/ATAC inputs for exploratory CD16+ monocyte comparators.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_cd8_holdout.py",
+    "summary": "Create a new CD8 T BMMC context, reserved from prior parameter development.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_cd8_multiome.py",
+    "summary": "Export reserved CD8 training RNA/ATAC in the same format as prior baselines.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "prepare_pando_bmmc",
+      "run_bmmc_differential_case",
+      "scipy.io"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_data_driven_benchmark_inputs.py",
+    "summary": "Export the original fitting cells with the data-selected benchmark genes.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_data_driven_multiome.py",
+    "summary": "Export matched RNA/ATAC counts for multiome baselines on the new panel.",
+    "imports": [
+      "bisect",
+      "collections",
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case",
+      "scipy.io"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_ery_holdout.py",
+    "summary": "Reserve Erythroblast cells and Ery pCHi-C for score-model validation.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_ery_multiome.py",
+    "summary": "Matched Erythroblast RNA/ATAC input for multimodal comparators.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_full_benchmark_inputs.py",
+    "summary": "Prepare the full motif-expressed TF x DE-target BMMC RNA benchmark.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_heldout_hic_peaks.py",
+    "summary": "Intersect external pCHi-C PIRs with ATAC peaks accessible in both held-out donors.",
+    "imports": [
+      "bisect",
+      "collections",
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_motif_hic_reference.py",
+    "summary": "Lift independent Javierre pCHi-C PIRs and select HOCOMOCO motifs.",
+    "imports": [
+      "collections",
+      "heargrn.paths",
+      "pathlib",
+      "pyliftover"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_proery_holdout.py",
+    "summary": "Predeclared coverage fallback: Proerythroblast with EP pCHi-C.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_proery_multiome.py",
+    "summary": "Matched fallback RNA/ATAC input.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_transitional_holdout.py",
+    "summary": "Reserve transitional B cells and tB pCHi-C before model selection.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_bmmc_transitional_multiome.py",
+    "summary": "Prepare matched RNA/ATAC baseline inputs for reserved transitional B cells.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/prepare_dixit_validation.py",
+    "summary": "Create disjoint K562 control input and perturbation-response evaluation table.",
+    "imports": [
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.sparse",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/prepare_figr_bmmc.py",
+    "summary": "Export genome-wide ATAC peaks required by FigR's background matching.",
+    "imports": [
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case",
+      "scipy.io"
+    ]
+  },
+  {
+    "path": "code/src/prepare_gm12878_figr.py",
+    "summary": "Export all GM12878 ATAC peaks for the project's FigR runner.",
+    "imports": [
+      "benchmark_gm12878",
+      "prepare_gm12878_pando",
+      "scipy.io"
+    ]
+  },
+  {
+    "path": "code/src/prepare_gm12878_pando.py",
+    "summary": "Export matched raw RNA and cis ATAC peaks for the GM12878 Pando runner.",
+    "imports": [
+      "benchmark_gm12878",
+      "heargrn.paths",
+      "pathlib",
+      "scipy.io",
+      "scipy.sparse"
+    ]
+  },
+  {
+    "path": "code/src/prepare_linger_bmmc_inputs.py",
+    "summary": "Export paired raw-count BMMC inputs for the official LINGER workflow.",
+    "imports": [
+      "__future__",
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case"
+    ]
+  },
+  {
+    "path": "code/src/prepare_pando_bmmc.py",
+    "summary": "Export the matched BMMC RNA/ATAC training cells for a direct Pando run.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case",
+      "run_bmmc_differential_case",
+      "scipy.io"
+    ]
+  },
+  {
+    "path": "code/src/prepare_sergio_truth_benchmark.py",
+    "summary": "Convert official SERGIO 100-gene DS1 simulated RNA and generating GRN.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/probe_bmmc_types.py",
+    "summary": "",
+    "imports": [
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib",
+      "prepare_bmmc_case"
+    ]
+  },
+  {
+    "path": "code/src/profile_full_case_screen.py",
+    "summary": "Time one full-predictor spline fit and a small-predictor fit on hESC discovery cells.",
+    "imports": [
+      "__future__",
+      "audit_case_candidate_scope",
+      "case_study_non_bmmc",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/reevaluate_real_beeline.py",
+    "summary": "Reevaluate locked real-data predictions after gene-symbol case normalization.",
+    "imports": [
+      "evaluate_external",
+      "run_real_beeline_batch"
+    ]
+  },
+  {
+    "path": "code/src/render_full_case_umaps.py",
+    "summary": "Render title-free single-panel UMAP PDFs for the two full-input case figures.",
+    "imports": [
+      "__future__",
+      "case_study_non_bmmc",
+      "mouse_figure3_palette",
+      "pathlib",
+      "run_case_full_candidates"
+    ]
+  },
+  {
+    "path": "code/src/report_bmmc_per_cell_fbeta.py",
+    "summary": "Report F1 and F0.1 separately for each BMMC cell type.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_all_case_full_candidates.py",
+    "summary": "Resume-safe six-context full-input AbductGRN rerun.",
+    "imports": [
+      "__future__",
+      "audit_case_candidate_scope",
+      "pathlib",
+      "run_case_full_candidates"
+    ]
+  },
+  {
+    "path": "code/src/run_beeline_expanded.py",
+    "summary": "Fit the remaining BEELINE generating networks under explicit TF policies.",
+    "imports": [
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_beeline_expanded_trees.py",
+    "summary": "Run matched Arboreto GENIE3/GRNBoost2 for added BEELINE networks.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_cd16_score.py",
+    "summary": "Run locked RNA score on exploratory CD16+ monocyte cells.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_cd16_tree_baselines.py",
+    "summary": "Tree comparator scores on exploratory CD16+ monocyte training cells.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_cd8_abductgrn.py",
+    "summary": "Fit locked tuned and original AbductGRN models on reserved CD8 training RNA.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_cd8_tree_baselines.py",
+    "summary": "Run GENIE3 and GRNBoost2 on the reserved CD8 training cells only.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_data_driven_abductgrn.py",
+    "summary": "Re-fit AbductGRN on the 20 TF x 100 target pilot, not the full panel.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_data_driven_tree_baselines.py",
+    "summary": "Run Arboreto GENIE3 and GRNBoost2 on the 20x100 pilot panel.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_differential_case.py",
+    "summary": "Four-lineage BMMC AbductGRN case study with a common edge universe.",
+    "imports": [
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib",
+      "prepare_bmmc_case",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_ery_score.py",
+    "summary": "Fit pre-score and locked score models on Erythroblast training RNA.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_ery_tree_baselines.py",
+    "summary": "Run fixed tree comparators on Erythroblast training cells.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_full_abductgrn.py",
+    "summary": "Fit AbductGRN on every selected TF and DE gene in one BMMC context.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_full_tree_baselines.py",
+    "summary": "Resumable full-TF GENIE3/GRNBoost2 fits for every covered target.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_proery_score.py",
+    "summary": "Run locked score models on fallback training RNA.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_proery_tree_baselines.py",
+    "summary": "Run tree baselines on fallback training RNA.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_transitional_abductgrn.py",
+    "summary": "Fit original and development-locked rules on reserved transitional B RNA.",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "run_bmmc_differential_case"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_transitional_tree_baselines.py",
+    "summary": "Run fixed tree comparators on transitional B training cells.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_bmmc_tree_benchmarks.py",
+    "summary": "Matched RNA-only tree baselines for the four-context BMMC case study.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/run_case_full_candidates.py",
+    "summary": "Run AbductGRN on every audited expressed TF and DE target in one context.",
+    "imports": [
+      "__future__",
+      "audit_case_candidate_scope",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_celloracle_beeline_gold.py",
+    "summary": "CellOracle 0.20.0 on BEELINE networks with no motif restriction.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "sklearn.decomposition"
+    ]
+  },
+  {
+    "path": "code/src/run_celloracle_bmmc.py",
+    "summary": "Run CellOracle 0.20.0 on a supplied matched BMMC training gene panel.",
+    "imports": [
+      "pathlib",
+      "scipy.io",
+      "sklearn.decomposition"
+    ]
+  },
+  {
+    "path": "code/src/run_experiments.py",
+    "summary": "Run reproducible exploratory AbductGRN experiments on local BEELINE data.",
+    "imports": [
+      "dataclasses",
+      "heargrn",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_followup_additional.py",
+    "summary": "Additional curated simulation families with independent JASPAR TF annotation.",
+    "imports": [
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_followup_batch.py",
+    "summary": "Run prespecified GSD and HSC repeats with measured cost and calibration.",
+    "imports": [
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_functional_parameter_sensitivity.py",
+    "summary": "Apply expression-only tuning to locked K562 and BMMC validation designs.",
+    "imports": [
+      "dataclasses",
+      "heargrn.pipeline",
+      "pathlib",
+      "run_paper_style_sensitivity",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/run_hesc_case_analysis.py",
+    "summary": "Reproduce the hESC case panels using the same pipeline as the mouse case.",
+    "imports": [
+      "__future__",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_paper_style_sensitivity.py",
+    "summary": "Expression-only tuning and BEELINE cell-count sensitivity.",
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_real_beeline_batch.py",
+    "summary": "RNA-only runs on seven BEELINE real datasets, then separate partial ChIP evaluation.",
+    "imports": [
+      "dataclasses",
+      "evaluate_external",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_real_parameter_sensitivity.py",
+    "summary": "Expression-CV parameter sensitivity on real BEELINE RNA with partial ChIP checks.",
+    "imports": [
+      "dataclasses",
+      "evaluate_external",
+      "heargrn.pipeline",
+      "pathlib",
+      "run_paper_style_sensitivity",
+      "run_real_beeline_batch"
+    ]
+  },
+  {
+    "path": "code/src/run_sergio_truth_benchmark.py",
+    "summary": "Matched AbductGRN, GENIE3, GRNBoost2 runs on SERGIO 100G RNA.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "dataclasses",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_synthetic_batch.py",
+    "summary": "Two synthetic BEELINE topologies with an all-gene regulator diagnostic policy.",
+    "imports": [
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/run_tree_baselines.py",
+    "summary": "GENIE3 and GRNBoost2 official Arboreto baselines on matched BEELINE edges.",
+    "imports": [
+      "arboreto.algo",
+      "arboreto.core",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/score_beeline_method_networks.py",
+    "summary": "Evaluate final BEELINE edge sets with explicit method-specific extraction.",
+    "imports": [
+      "__future__",
+      "benchmark_beeline_expanded",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/score_bmmc_data_driven_benchmark.py",
+    "summary": "Score completed 20x100 BMMC pilot reruns on the same covered PU reference.",
+    "imports": [
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/score_bmmc_full_benchmark.py",
+    "summary": "Score six completed full-scope BMMC reruns on covered structural pairs.",
+    "imports": [
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/score_granie_bmmc.py",
+    "summary": "Score completed, official GRaNIE eGRNs on the frozen four-context BMMC panel.",
+    "imports": [
+      "__future__",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/score_linger_bmmc.py",
+    "summary": "Append official LINGER BMMC scores without rewriting existing method rows.",
+    "imports": [
+      "__future__",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/score_top20_auroc_all.py",
+    "summary": "Compute within-prefix AUROC for all frozen BMMC and BEELINE benchmarks.",
+    "imports": [
+      "__future__",
+      "benchmark_beeline_expanded",
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/select_bmmc_data_driven_panel.py",
+    "summary": "Select BMMC TFs and differential targets without looking at edge labels.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib",
+      "prepare_bmmc_case",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/splice_full_case_section.py",
+    "summary": "Replace the V9 small-panel case subsection with the full-input rerun subsection.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/summarize_experiments.py",
+    "summary": "Summarize saved predictions; absolute Spearman is a diagnostic comparator.",
+    "imports": [
+      "collections",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/summarize_followup.py",
+    "summary": "Summarize follow-up experiments without treating partial references as full truth.",
+    "imports": [
+      "pathlib",
+      "scipy.stats"
+    ]
+  },
+  {
+    "path": "code/src/summarize_full_case_grn.py",
+    "summary": "Summarize completed full-input, budgeted case GRN runs without loading all pairs.",
+    "imports": [
+      "__future__",
+      "audit_case_candidate_scope",
+      "collections",
+      "matplotlib.colors",
+      "matplotlib.patches",
+      "pathlib",
+      "run_case_full_candidates"
+    ]
+  },
+  {
+    "path": "code/src/summarize_paper_style_sensitivity.py",
+    "summary": "Summarize paired cell-count and expression-CV sensitivity without test tuning.",
+    "imports": [
+      "collections",
+      "evaluate_external",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/summarize_split_reproducibility.py",
+    "summary": "Tie-aware summary of disjoint-half network reproducibility.",
+    "imports": [
+      "collections",
+      "evaluate_split_reproducibility",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/tests/test_external_evaluation.py",
+    "summary": "",
+    "imports": [
+      "evaluate_external",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/tests/test_multiome_rescue.py",
+    "summary": "",
+    "imports": [
+      "heargrn.multiome_rescue",
+      "heargrn.pipeline",
+      "pathlib",
+      "scipy.io",
+      "scipy.sparse"
+    ]
+  },
+  {
+    "path": "code/src/tests/test_parameter_tuning.py",
+    "summary": "",
+    "imports": [
+      "heargrn.pipeline",
+      "run_paper_style_sensitivity"
+    ]
+  },
+  {
+    "path": "code/src/tests/test_pipeline.py",
+    "summary": "",
+    "imports": [
+      "heargrn.pipeline",
+      "pathlib",
+      "unittest.mock"
+    ]
+  },
+  {
+    "path": "code/src/tests/test_promoter_prior.py",
+    "summary": "",
+    "imports": [
+      "heargrn.pipeline",
+      "heargrn.promoter_prior",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/tune_abductgrn_bmmc_development.py",
+    "summary": "Small, fixed parameter search on four previously examined BMMC contexts.",
+    "imports": [
+      "dataclasses",
+      "evaluate_bmmc_motif_hic_reference",
+      "heargrn.pipeline",
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/tune_abductgrn_full_score_oof.py",
+    "summary": "Cross-fit AbductGRN ranking parameters across four BMMC contexts.",
+    "imports": [
+      "pathlib",
+      "scipy.stats",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/tune_beeline_three_abductgrn.py",
+    "summary": "Exploratory parameter search for three BEELINE families; comparators are untouched.",
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "heargrn.paths",
+      "heargrn.pipeline",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/tune_bmmc_discovery_prediction.py",
+    "summary": "Select spline dimension and group penalty from discovery RNA alone.",
+    "imports": [
+      "dataclasses",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/tune_bmmc_module_prediction.py",
+    "summary": "Tune module count and TF penalty using discovery-only module prediction.",
+    "imports": [
+      "dataclasses",
+      "heargrn.pipeline",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/tune_bmmc_weights_fixed_development.py",
+    "summary": "Tune existing multiome weights on non-CD4 development contexts only.",
+    "imports": [
+      "__future__",
+      "pathlib",
+      "score_bmmc_data_driven_benchmark",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/tune_edge_score_bmmc.py",
+    "summary": "Tune candidate ranking on six already inspected BMMC contexts only.",
+    "imports": [
+      "dataclasses",
+      "evaluate_bmmc_motif_hic_reference",
+      "heargrn.pipeline",
+      "pathlib",
+      "sklearn.metrics",
+      "tune_parent_expansion_bmmc"
+    ]
+  },
+  {
+    "path": "code/src/tune_parent_expansion_bmmc.py",
+    "summary": "Finite development search for parent expansion; never reads transitional B labels.",
+    "imports": [
+      "dataclasses",
+      "evaluate_bmmc_motif_hic_reference",
+      "heargrn.pipeline",
+      "pathlib",
+      "sklearn.metrics"
+    ]
+  },
+  {
+    "path": "code/src/update_beeline_paper_tables.py",
+    "summary": "Embed the frozen ten-network BEELINE benchmark tables in V9 LaTeX.",
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "code/src/write_bmmc_data_driven_motifs.py",
+    "summary": "Export the first HOCOMOCO12 CORE matrix for each selected BMMC TF.",
+    "imports": [
+      "heargrn.paths",
+      "pathlib"
+    ]
+  }
+]
